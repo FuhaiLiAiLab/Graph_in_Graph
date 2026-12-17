@@ -21,6 +21,8 @@ into graph_x; edges use the same node indexing. The fixed configuration expects
 6 gene channels and 42 phenotype features. See `processed_data/scripts/load_fold.py`
 for shape checks and `runtime.load_pair` for family/subject checks.
 
-Only source code is included. Keep prepared data, patient identifiers,
-labels and predictions outside version control. Local output artifacts are
-excluded by `.gitignore`.
+Source code and the documented pretrained Full bundle are included. The bundle
+contains model weights, input schemas and aggregate training-fitted preprocessing
+parameters. Keep participant-level prepared data, patient identifiers, labels and
+predictions outside version control. Other local output artifacts are excluded
+by `.gitignore`.

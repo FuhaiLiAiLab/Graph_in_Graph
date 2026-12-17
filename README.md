@@ -30,7 +30,7 @@ Run compute commands on allocated compute nodes when using Slurm. GPU IDs are ta
 
 GiG Full uses K=24, four gene layers and two patient layers with bidirectional patient/category edges. GAT and GIN are the updated independent baselines, not unchanged original architectures or replacements of the Full encoder. The modality ablations also differ from Full in loss, so they are not strictly loss-matched comparisons.
 
-Only fixed parameter sets are distributed. No hyperparameter search code, search history, model-score tables, or report aggregation pipeline is included.
+Fixed parameter sets and [25 pretrained Full checkpoints](pretrained/full_selected5/README.md) are distributed. The checkpoint bundle includes input schemas, fold-fitted preprocessing parameters and a loading guide. No hyperparameter search code, search history, separate model-score tables, or report aggregation pipeline is included; original checkpoints retain their validation metric metadata.
 
 ## Data preparation
 
@@ -79,7 +79,7 @@ The exporter builds independent `single_group/` and `inter/` Shiny folders. See 
 python -m pytest -q tests processed_data/scripts/test_preprocessing.py
 ```
 
-Tests use synthetic data. They cover preprocessing, modalities, checkpoint recovery, fixed baseline PCA, selected-checkpoint export and RNA-score behavior. No real cohort or trained checkpoint is bundled. Test outcomes and development audit logs are maintained outside this repository.
+Tests use synthetic data. They cover preprocessing, modalities, checkpoint recovery, fixed baseline PCA, selected-checkpoint export and RNA-score behavior. No participant-level cohort data are bundled. The pretrained Full files are separate from the synthetic tests; their publication verification scope is documented in the bundle README. Test outcomes and development audit logs are maintained outside this repository.
 
 ## Repository layout
 
