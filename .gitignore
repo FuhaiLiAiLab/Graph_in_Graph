@@ -87,3 +87,8 @@ eqtl_targets_pvalue_check.csv
 /shinyapp/**/data/
 /shinyapp/**/pvalues_output/
 /shinyapp/**/t6.txt
+
+# Audited pretrained Full release only; other training outputs remain ignored.
+!/pretrained/full_selected5/seed_*/fold_*/rule_balanced_guard.pt
+!/pretrained/full_selected5/preprocessing/fold_*/gene_parameters.npz
+!/pretrained/full_selected5/preprocessing/fold_*/phenotype_parameters.npz

@@ -1,0 +1,20 @@
+{
+  "gene_count": 1390,
+  "gene_channels": 6,
+  "phenotype_features": 42,
+  "gene_layout": "[subject, gene, channel], C-order flatten to [subject, gene*channel]",
+  "class_order": [
+    "T2D",
+    "PreT2D",
+    "No-T2D"
+  ],
+  "class_labels": [
+    0,
+    1,
+    2
+  ],
+  "graph_policy": "patient_category_bidirectional",
+  "expected_original_data_signature": "2fa2810952bacb160cefb308d884f53491e09ca0046db65a0ae99be2b986e6fb",
+  "gene_edges": "gene_edges.csv retains the original directed edge row order; map symbols using genes.csv",
+  "preprocessing": "Use the parameters for the checkpoint fold; all five seeds share each fold preprocessing fit. Gene parameters use flattened gene-major order; phenotype parameters cover only the 40 continuous features, followed by two sex one-hot columns."
+}

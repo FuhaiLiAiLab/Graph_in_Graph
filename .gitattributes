@@ -1,0 +1,4 @@
+# Keep archived input schemas and binary artifacts byte-identical across platforms.
+pretrained/full_selected5/input_schema/*.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+pretrained/full_selected5/**/*.pt -text
+pretrained/full_selected5/**/*.npz -text

@@ -1,0 +1,26 @@
+{
+  "model": "GiG Full",
+  "code_base_commit": "8fc5b21272c958136b553b107b69dcc1a7a9fc23",
+  "checkpoint_rule": "balanced_guard",
+  "seeds": [
+    2026,
+    1011054569,
+    1214932956,
+    2675655364,
+    3324564229
+  ],
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "checkpoint_count": 25,
+  "purpose": "Exact original checkpoints used for the selected-five-seed RNA-weighted downstream network analysis.",
+  "selection_note": "These five seeds were selected after inspecting validation results. They are not a prospectively fixed independent test set.",
+  "file_integrity": "Checkpoints are byte-for-byte copies of the downstream source manifest; no weights or metadata were rewritten.",
+  "checkpoint_contents": "model_state, model_config, seed/fold/epoch, data_signature, class_weights, validation metrics, selection and reproducibility/graph metadata; not an optimizer-resume snapshot.",
+  "validation_scope": "Original downstream loading/export records were previously verified; this publication checks exact file hashes, fixed configuration consistency and schema. No new forward pass was run for this file-only publication.",
+  "data_availability": "No individual participant data, identifiers, labels, predictions, fold membership, source paths or raw omics are distributed. Fold-fitted aggregate preprocessing parameters are included."
+}

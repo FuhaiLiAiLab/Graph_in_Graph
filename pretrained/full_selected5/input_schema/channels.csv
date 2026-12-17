@@ -1,0 +1,7 @@
+channel_index,channel_name
+0,rna
+1,core_promoter
+2,proximal_promoter
+3,distal_promoter
+4,upstream
+5,downstream
